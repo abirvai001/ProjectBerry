@@ -1,0 +1,9 @@
+# Public release — local analysis and rendering only (no downloader).
+faster-whisper>=1.1
+# faster-whisper calls av.open(..., metadata_errors=...), which PyAV 17+ removed.
+av<17
+numpy>=1.26
+opencv-python-headless>=4.9
+
+# YouTube download support (used by the Automation tab)
+yt-dlp>=2024.12.13
