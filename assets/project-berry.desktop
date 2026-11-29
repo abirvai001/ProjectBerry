@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Project Berry
+GenericName=Reels Creator
+Comment=Find the moments in your footage and cut vertical reels locally
+Exec=project-berry %U
+Icon=project-berry
+Terminal=false
+Categories=AudioVideo;Video;
+Keywords=GTA;clips;reels;shorts;caption;subtitles;editor;
+StartupNotify=true
+StartupWMClass=xyz.strawhats.ProjectBerry
+X-Strawhats-Studio=Strawhats Studios
+X-Strawhats-URL=https://go.strawhats-studios.xyz
