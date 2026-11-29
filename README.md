@@ -4,7 +4,7 @@ A local desktop app that finds the strongest moments in your own footage and
 cuts them into vertical 1080x1920 reels with burned-in captions. Runs entirely
 on your machine: no account, no upload, no telemetry.
 
-built by [Strawhats Studios](https://go.strawhats-studios.xyz) -
+[Strawhats Studios](https://go.strawhats-studios.xyz) -
 [@abirvai001](https://github.com/abirvai001)
 
 ![Project Berry](docs/screenshot.png)
